@@ -1,0 +1,153 @@
+{
+  "common": {
+    "bookNow": "Забронировать",
+    "contactUs": "Связаться с нами",
+    "learnMore": "Подробнее",
+    "submit": "Отправить",
+    "perDay": "/ День",
+    "days": "Дней",
+    "noDepositRequired": "Залог не требуется",
+    "currency": {
+      "eur": "EUR",
+      "usd": "USD"
+    }
+  },
+  "nav": {
+    "home": "Главная",
+    "locations": "Локации",
+    "faq": "FAQ",
+    "aboutUs": "О нас",
+    "team": "Команда",
+    "whyUs": "Почему мы",
+    "blog": "Блог",
+    "contact": "Контакты"
+  },
+  "locations": {
+    "tbilisi": "Тбилиси",
+    "tbilisiAirport": "Аэропорт Тбилиси",
+    "batumi": "Батуми",
+    "batumiAirport": "Аэропорт Батуми",
+    "kutaisi": "Кутаиси",
+    "kutaisiAirport": "Аэропорт Кутаиси"
+  },
+  "hero": {
+    "title": "Аренда авто в {city} от €{price}/день",
+    "subtitle": "Широкий выбор автомобилей для каждого"
+  },
+  "search": {
+    "pickUp": "Получение",
+    "return": "Возврат",
+    "dateRange": "Даты",
+    "search": "Поиск"
+  },
+  "whyChoose": {
+    "title": "Почему путешественники выбирают WeRent",
+    "carsForEveryTrip": "Авто для каждой поездки",
+    "carsForEveryTripDesc": "От компактных городских авто до внедорожников 4x4",
+    "fullyCovered": "Полное покрытие",
+    "fullyCoveredDesc": "Страховка КАСКО включена в каждую аренду",
+    "zeroDeposit": "Без залога",
+    "zeroDepositDesc": "Залог не требуется",
+    "support": "Поддержка 24/7",
+    "supportDesc": "Круглосуточная помощь с возможностью замены автомобиля"
+  },
+  "popularCars": {
+    "title": "Самые популярные авто в {city}"
+  },
+  "whyRent": {
+    "title": "Почему стоит арендовать с WeRent?"
+  },
+  "cheapestCars": {
+    "title": "Самые доступные авто в {city}"
+  },
+  "testimonials": {
+    "title": "Что говорят наши клиенты"
+  },
+  "faqSection": {
+    "title": "Часто задаваемые вопросы"
+  },
+  "otherLocations": {
+    "title": "Другие локации"
+  },
+  "car": {
+    "passengers": "Пассажиры",
+    "luggage": "Багаж",
+    "doors": "Двери",
+    "fuel": "Топливо",
+    "transmission": "Коробка передач",
+    "driveType": "Привод",
+    "year": "Год",
+    "category": "Категория",
+    "features": "Особенности"
+  },
+  "booking": {
+    "pickupLocation": "Место получения",
+    "returnLocation": "Место возврата",
+    "pickupDate": "Дата получения",
+    "returnDate": "Дата возврата",
+    "extras": "Дополнительно",
+    "insurance": "Страховка",
+    "paymentMethod": "Способ оплаты",
+    "payByCash": "Оплата наличными",
+    "payByCard": "Оплата картой",
+    "cardFeeNote": "При оплате кредитной картой взимается дополнительная комиссия 3,5%. Ваша карта будет списана в GEL (грузинский лари) по прибытии. Иностранные банки обычно имеют более низкие курсы обмена GEL, чем местные обменные пункты.",
+    "personalDetails": "Личные данные",
+    "fullName": "Полное имя",
+    "email": "E-mail",
+    "country": "Страна",
+    "phone": "Номер телефона",
+    "additionalInfo": "Дополнительная информация",
+    "additionalInfoPlaceholder": "Время получения/возврата, номер рейса для аэропорта, особые пожелания...",
+    "completeBooking": "Завершить бронирование",
+    "detailsRequired": "Для продолжения необходимы личные данные"
+  },
+  "insurance": {
+    "premium": "Премиум",
+    "premiumIncluded": "Включено",
+    "superCover": "Супер покрытие",
+    "superCoverPrice": "€4/День",
+    "deductible": "Франшиза",
+    "thirdPartyLiability": "Ответственность перед третьими лицами",
+    "windshieldMirrors": "Лобовое стекло / Зеркала",
+    "accessories": "Аксессуары",
+    "depositRequired": "Требуется залог"
+  },
+  "priceBreakdown": {
+    "title": "Расчёт стоимости",
+    "days": "Дней",
+    "discount": "Скидка",
+    "dailyPrice": "Цена за день",
+    "pickup": "Получение",
+    "dropoff": "Возврат",
+    "serviceFee": "Сервисный сбор",
+    "cardFee": "Комиссия карты (3,5%)",
+    "totalPrice": "Итого"
+  },
+  "contact": {
+    "title": "Связаться с нами",
+    "firstName": "Имя",
+    "lastName": "Фамилия",
+    "email": "Email",
+    "phone": "Телефон",
+    "message": "Сообщение",
+    "send": "Отправить",
+    "successMessage": "Спасибо! Ваша заявка получена!",
+    "errorMessage": "Ой! Что-то пошло не так при отправке формы.",
+    "emailLabel": "Напишите нам на email",
+    "phoneLabel": "Позвоните для любой помощи",
+    "whatsappLabel": "Свяжитесь с нами через WhatsApp",
+    "officeLabel": "Посетите наш офис",
+    "address": "Георгия Данелия 21, Тбилиси, Грузия"
+  },
+  "footer": {
+    "locations": "Локации",
+    "topLocations": "Популярные локации",
+    "contactInfo": "Контакты",
+    "company": "Компания",
+    "about": "О нас",
+    "legal": "Правовая информация",
+    "termsAndConditions": "Условия использования",
+    "privacyPolicy": "Политика конфиденциальности",
+    "allRightsReserved": "Все права защищены"
+  }
+}
