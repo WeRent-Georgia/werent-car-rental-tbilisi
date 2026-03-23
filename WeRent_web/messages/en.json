@@ -69,6 +69,15 @@
   "otherLocations": {
     "title": "Other Locations"
   },
+  "cars": {
+    "title": "Our Fleet",
+    "noResults": "No cars match your filters",
+    "allCategories": "All Categories",
+    "allTransmissions": "All Transmissions",
+    "allFuels": "All Fuel Types",
+    "sortLowToHigh": "Price: Low to High",
+    "sortHighToLow": "Price: High to Low"
+  },
   "car": {
     "passengers": "Passengers",
     "luggage": "Luggage",
@@ -99,29 +108,53 @@
     "additionalInfo": "Additional Booking Information",
     "additionalInfoPlaceholder": "Pickup/dropoff times, flight number if airport, special requests...",
     "completeBooking": "Complete Booking",
-    "detailsRequired": "Personal details required to proceed"
+    "detailsRequired": "Personal details required to proceed",
+    "rentalDetails": "Rental Details",
+    "perDay": "day",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email address",
+    "fullNamePlaceholder": "John Doe",
+    "emailPlaceholder": "john@example.com",
+    "countryPlaceholder": "e.g. United States",
+    "phonePlaceholder": "+1 234 567 8900",
+    "submitting": "Submitting...",
+    "submitError": "Something went wrong. Please try again."
   },
   "insurance": {
+    "title": "Insurance",
     "premium": "Premium",
+    "premiumName": "Premium",
     "premiumIncluded": "Included",
     "superCover": "Super Cover",
+    "superCoverName": "Super Cover",
     "superCoverPrice": "€4/Day",
     "deductible": "Deductible",
+    "thirdParty": "Third Party Liability",
     "thirdPartyLiability": "Third Party Liability",
+    "windshield": "Windshield / Mirrors",
     "windshieldMirrors": "Windshield / Mirrors",
     "accessories": "Accessories",
-    "depositRequired": "Deposit Required"
+    "depositRequired": "Deposit Required",
+    "included": "Included",
+    "notCovered": "Not covered",
+    "covered": "Covered",
+    "perDay": "day"
   },
   "priceBreakdown": {
     "title": "Price Breakdown",
     "days": "Days",
     "discount": "Discount",
     "dailyPrice": "Daily Price",
+    "rental": "Rental",
     "pickup": "Pickup",
     "dropoff": "Dropoff",
+    "pickupFee": "Pickup Fee",
+    "dropoffFee": "Dropoff Fee",
+    "insurance": "Insurance Upgrade",
     "serviceFee": "Service Fee",
     "cardFee": "Card Fee (3.5%)",
-    "totalPrice": "Total Price"
+    "totalPrice": "Total Price",
+    "selectDates": "Select dates to see pricing"
   },
   "contact": {
     "title": "Contact Us",

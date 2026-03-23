@@ -69,6 +69,15 @@
   "otherLocations": {
     "title": "Другие локации"
   },
+  "cars": {
+    "title": "Наш автопарк",
+    "noResults": "Нет автомобилей, соответствующих фильтрам",
+    "allCategories": "Все категории",
+    "allTransmissions": "Все коробки передач",
+    "allFuels": "Все типы топлива",
+    "sortLowToHigh": "Цена: по возрастанию",
+    "sortHighToLow": "Цена: по убыванию"
+  },
   "car": {
     "passengers": "Пассажиры",
     "luggage": "Багаж",
@@ -99,29 +108,53 @@
     "additionalInfo": "Дополнительная информация",
     "additionalInfoPlaceholder": "Время получения/возврата, номер рейса для аэропорта, особые пожелания...",
     "completeBooking": "Завершить бронирование",
-    "detailsRequired": "Для продолжения необходимы личные данные"
+    "detailsRequired": "Для продолжения необходимы личные данные",
+    "rentalDetails": "Детали аренды",
+    "perDay": "день",
+    "required": "Это поле обязательно",
+    "invalidEmail": "Введите корректный email",
+    "fullNamePlaceholder": "Иван Иванов",
+    "emailPlaceholder": "ivan@example.com",
+    "countryPlaceholder": "например, Россия",
+    "phonePlaceholder": "+7 999 123 4567",
+    "submitting": "Отправка...",
+    "submitError": "Что-то пошло не так. Попробуйте ещё раз."
   },
   "insurance": {
+    "title": "Страховка",
     "premium": "Премиум",
+    "premiumName": "Премиум",
     "premiumIncluded": "Включено",
     "superCover": "Супер покрытие",
+    "superCoverName": "Супер покрытие",
     "superCoverPrice": "€4/День",
     "deductible": "Франшиза",
+    "thirdParty": "Ответственность перед третьими лицами",
     "thirdPartyLiability": "Ответственность перед третьими лицами",
+    "windshield": "Лобовое стекло / Зеркала",
     "windshieldMirrors": "Лобовое стекло / Зеркала",
     "accessories": "Аксессуары",
-    "depositRequired": "Требуется залог"
+    "depositRequired": "Требуется залог",
+    "included": "Включено",
+    "notCovered": "Не покрывается",
+    "covered": "Покрывается",
+    "perDay": "день"
   },
   "priceBreakdown": {
     "title": "Расчёт стоимости",
     "days": "Дней",
     "discount": "Скидка",
     "dailyPrice": "Цена за день",
+    "rental": "Аренда",
     "pickup": "Получение",
     "dropoff": "Возврат",
+    "pickupFee": "Сбор за получение",
+    "dropoffFee": "Сбор за возврат",
+    "insurance": "Доплата за страховку",
     "serviceFee": "Сервисный сбор",
     "cardFee": "Комиссия карты (3,5%)",
-    "totalPrice": "Итого"
+    "totalPrice": "Итого",
+    "selectDates": "Выберите даты для расчёта стоимости"
   },
   "contact": {
     "title": "Связаться с нами",

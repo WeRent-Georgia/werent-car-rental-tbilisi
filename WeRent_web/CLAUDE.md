@@ -106,10 +106,9 @@ The pricing logic lives in `/lib/pricing.ts` — this is the single source of tr
 
 ```ts
 // Server component data fetching pattern
-import { createServerComponentClient } from '@supabase/auth-helpers-nextjs'
-import { cookies } from 'next/headers'
+import { createClient } from '@/lib/supabase/server'
 
-const supabase = createServerComponentClient({ cookies })
+const supabase = await createClient()
 const { data, error } = await supabase.from('cars').select('*').eq('is_active', true)
 ```
 
