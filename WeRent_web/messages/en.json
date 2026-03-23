@@ -1,0 +1,186 @@
+{
+  "common": {
+    "bookNow": "Book now",
+    "contactUs": "Contact Us",
+    "learnMore": "Learn More",
+    "submit": "Submit",
+    "perDay": "/ Day",
+    "days": "Days",
+    "noDepositRequired": "No deposit required",
+    "currency": {
+      "eur": "EUR",
+      "usd": "USD"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "locations": "Locations",
+    "faq": "FAQ",
+    "aboutUs": "About Us",
+    "team": "Team",
+    "whyUs": "Why Us",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "locations": {
+    "tbilisi": "Tbilisi",
+    "tbilisiAirport": "Tbilisi Airport",
+    "batumi": "Batumi",
+    "batumiAirport": "Batumi Airport",
+    "kutaisi": "Kutaisi",
+    "kutaisiAirport": "Kutaisi Airport"
+  },
+  "hero": {
+    "title": "{city} Car Rentals from €{price}/day",
+    "subtitle": "A wide range of cars for every individual"
+  },
+  "search": {
+    "pickUp": "Pick Up",
+    "return": "Return",
+    "dateRange": "Date Range",
+    "search": "Search"
+  },
+  "whyChoose": {
+    "title": "Why travelers choose WeRent",
+    "carsForEveryTrip": "Cars for Every Trip",
+    "carsForEveryTripDesc": "From compact city cars to rugged 4x4 adventure vehicles",
+    "fullyCovered": "Fully Covered",
+    "fullyCoveredDesc": "100% Casco insurance included with every rental",
+    "zeroDeposit": "Zero Deposit Policy",
+    "zeroDepositDesc": "No upfront security deposit required",
+    "support": "24/7 Support",
+    "supportDesc": "Round-the-clock assistance with vehicle replacement available"
+  },
+  "popularCars": {
+    "title": "Most Popular Cars in {city}"
+  },
+  "whyRent": {
+    "title": "Why rent with WeRent?"
+  },
+  "cheapestCars": {
+    "title": "The Cheapest Cars in {city}"
+  },
+  "testimonials": {
+    "title": "What our customers say"
+  },
+  "faqSection": {
+    "title": "Frequently Asked Questions"
+  },
+  "otherLocations": {
+    "title": "Other Locations"
+  },
+  "cars": {
+    "title": "Our Fleet",
+    "noResults": "No cars match your filters",
+    "allCategories": "All Categories",
+    "allTransmissions": "All Transmissions",
+    "allFuels": "All Fuel Types",
+    "sortLowToHigh": "Price: Low to High",
+    "sortHighToLow": "Price: High to Low"
+  },
+  "car": {
+    "passengers": "Passengers",
+    "luggage": "Luggage",
+    "doors": "Doors",
+    "fuel": "Fuel",
+    "transmission": "Transmission",
+    "driveType": "Drive Type",
+    "year": "Year",
+    "category": "Category",
+    "features": "Features"
+  },
+  "booking": {
+    "pickupLocation": "Pickup Location",
+    "returnLocation": "Return Location",
+    "pickupDate": "Pickup Date",
+    "returnDate": "Return Date",
+    "extras": "Extras",
+    "insurance": "Insurance",
+    "paymentMethod": "Payment Method",
+    "payByCash": "Pay by Cash",
+    "payByCard": "Pay by Card",
+    "cardFeeNote": "In case of credit card payment, an additional 3.5% charge will be applied. Your card will be charged in GEL (Georgian Lari) upon arrival. Foreign banks usually have lower exchange rates for GEL than local exchange offices.",
+    "personalDetails": "Personal Details",
+    "fullName": "Full Name",
+    "email": "E-mail",
+    "country": "Country",
+    "phone": "Phone Number",
+    "additionalInfo": "Additional Booking Information",
+    "additionalInfoPlaceholder": "Pickup/dropoff times, flight number if airport, special requests...",
+    "completeBooking": "Complete Booking",
+    "detailsRequired": "Personal details required to proceed",
+    "rentalDetails": "Rental Details",
+    "perDay": "day",
+    "required": "This field is required",
+    "invalidEmail": "Please enter a valid email address",
+    "fullNamePlaceholder": "John Doe",
+    "emailPlaceholder": "john@example.com",
+    "countryPlaceholder": "e.g. United States",
+    "phonePlaceholder": "+1 234 567 8900",
+    "submitting": "Submitting...",
+    "submitError": "Something went wrong. Please try again."
+  },
+  "insurance": {
+    "title": "Insurance",
+    "premium": "Premium",
+    "premiumName": "Premium",
+    "premiumIncluded": "Included",
+    "superCover": "Super Cover",
+    "superCoverName": "Super Cover",
+    "superCoverPrice": "€4/Day",
+    "deductible": "Deductible",
+    "thirdParty": "Third Party Liability",
+    "thirdPartyLiability": "Third Party Liability",
+    "windshield": "Windshield / Mirrors",
+    "windshieldMirrors": "Windshield / Mirrors",
+    "accessories": "Accessories",
+    "depositRequired": "Deposit Required",
+    "included": "Included",
+    "notCovered": "Not covered",
+    "covered": "Covered",
+    "perDay": "day"
+  },
+  "priceBreakdown": {
+    "title": "Price Breakdown",
+    "days": "Days",
+    "discount": "Discount",
+    "dailyPrice": "Daily Price",
+    "rental": "Rental",
+    "pickup": "Pickup",
+    "dropoff": "Dropoff",
+    "pickupFee": "Pickup Fee",
+    "dropoffFee": "Dropoff Fee",
+    "insurance": "Insurance Upgrade",
+    "serviceFee": "Service Fee",
+    "cardFee": "Card Fee (3.5%)",
+    "totalPrice": "Total Price",
+    "selectDates": "Select dates to see pricing"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send Message",
+    "successMessage": "Thank you! Your submission has been received!",
+    "errorMessage": "Oops! Something went wrong while submitting the form.",
+    "emailLabel": "Feel free to email us directly",
+    "phoneLabel": "Call us for any assistance or inquiries",
+    "whatsappLabel": "Contact us via WhatsApp",
+    "officeLabel": "Visit our office at this location",
+    "address": "21 Giorgi Danelia, Tbilisi, Georgia"
+  },
+  "footer": {
+    "locations": "Locations",
+    "topLocations": "Top Locations",
+    "contactInfo": "Contact",
+    "company": "Company",
+    "about": "About",
+    "legal": "Legal",
+    "termsAndConditions": "Terms and Conditions",
+    "privacyPolicy": "Privacy Policy",
+    "allRightsReserved": "All rights reserved"
+  }
+}
